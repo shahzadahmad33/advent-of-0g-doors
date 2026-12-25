@@ -2,7 +2,7 @@ import os, json, urllib.request, datetime
 KEY=os.environ['OG_API_KEY']
 URL='https://router-api.0g.ai/v1/chat/completions'
 def call(messages,label):
-    body=json.dumps({'model':'0gm-2.0','messages':messages,'max_tokens':300}).encode()
+    body=json.dumps({'model':'0gm-2.0','messages':messages,'max_tokens':1200}).encode()
     req=urllib.request.Request(URL,data=body,method='POST',headers={'Authorization':'Bearer '+KEY,'Content-Type':'application/json','X-0G-Campaign':'advent-2026','X-0G-Source-Id':'advent-of-0g'})
     print(label,datetime.datetime.now(datetime.timezone.utc).isoformat(),'model=0gm-2.0 headers=X-0G-Campaign:advent-2026,X-0G-Source-Id:advent-of-0g messages=',len(messages),flush=True)
     with urllib.request.urlopen(req,timeout=120) as r:

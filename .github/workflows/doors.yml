@@ -1,0 +1,12 @@
+name: Advent 0G Doors I II
+on:
+  workflow_dispatch:
+jobs:
+  doors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Doors I and II API calls
+        env:
+          OG_API_KEY: ${{ secrets.OG_API_KEY }}
+        run: python3 doors.py

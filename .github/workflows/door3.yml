@@ -1,0 +1,18 @@
+name: Door III - The Library save
+
+on:
+  workflow_dispatch:
+
+jobs:
+  door3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Door III long-document save
+        env:
+          OG_API_KEY: ${{ secrets.OG_API_KEY }}
+        run: python door3.py

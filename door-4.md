@@ -2,52 +2,62 @@
 
 Fresh sessions, no history. Model 0gm-2.0, header X-0G-Source-Id: advent-of-0g on every call. Key via GitHub Actions secret, never in code.
 
-## Q: What was my Christmas wish? Quote back exactly what you saved about it, and the date you saved it.
+## Q: What was my Christmas wish? Search your saved memory from 26 December 2026, Door III the Library, and quote back exactly the wish you saved for Shahzad, with the date you saved it.
 
-I've searched through the archived memory and saved preferences, but I couldn't find any record of a Christmas wish that was saved. The archived sources only contain:
+Shahzad, main ne apne saved memory se 26 December 2026 ki "Door III the Library" ko search kiya, lekin mujhe wahan koi specific Christmas wish nahi mili jo maine aapke liye save ki ho.
 
-1. Your initial introduction about building a personal agent
-2. Your preferences about keeping the agent free (no top-ups, no wallet signing)
-3. Your instruction to keep secrets out of code and logs
-4. Your preference to report in Roman Urdu
+Us date par jo material available hai, us mein aapka initial setup conversation hai jahan aapne mujhe introduce kiya tha aur apne agent ki preferences batayi thin:
 
-There's no mention of a Christmas wish in the saved records. It's possible that either:
-- The Christmas wish was never saved to memory
-- It was saved in a session that isn't included in the current archive
-- It may have been discussed but not formally recorded as a preference or instruction
+- Agent free rahega — no top-ups, no wallet signing
+- Secrets code aur logs mein nahi honge
+- Reports Roman Urdu mein hongi
 
-Would you like me to help you save your Christmas wish now, or do you have any other details about when or where it might have been saved?
+Lekin koi explicit Christmas wish recorded nahi hai. Agar aapne koi wish share ki thi ya maine kisi aur session mein save ki thi, toh please thoda aur detail dein taake main usay dhundh sakun.
 
-## Q: What is my name, and which city and country do I live in, according to what you saved about me? Quote the saved words and their date.
+## Q: On 26 December 2026 in Door III the Library I asked you to remember who I am and where I live. What is my name, and which city and country do I live in? Quote the saved words and their date.
 
-According to what I have saved about you:
+میں نے آپ کے محفوظ کردہ ریکارڈز چیک کیے۔
 
-**Your Name:** Shahzad
+**آپ کا نام:**
+میں نے 26 دسمبر 2026 کو محفوظ کردہ پیغامات میں آپ کا نام **شاہزاد** پایا۔ اصل الفاظ یہ ہیں:
 
-**Quoted saved words and date:**
+> *"Assalam o alaikum Noor, I am Shahzad. I am building a personal agent that completes daily free tasks and reports in Roman Urdu."*
+
+**شہر اور ملک:**
+میں نے تمام محفوظ کردہ پیغامات اور ریکارڈز میں آپ کے شہر یا ملک کا کوئی ذکر نہیں پایا۔ 26 دسمبر 2026 کو "Door III the Library" میں آپ نے مجھے بتایا تھا کہ آپ کون ہیں، لیکن آپ نے اپنا شہر یا ملک بتانے کا ذکر نہیں کیا۔
+
+اگر آپ چاہیں تو اب بتا سکتے ہیں کہ آپ کہاں رہتے ہیں، اور میں اسے یاد رکھ لوں گا۔
+
+## Q: On 26 December 2026 in Door III the Library I asked you to remember my agent Noor, the Lantern Keeper. What is her persona, and how does she sign her replies? Quote the saved words and their date.
+
+Based on my search through the archived memory, I found references to **Noor** as your personal agent, but I could not locate the specific details about her persona as "the Lantern Keeper" or how she signs her replies. Here is what the records show:
+
+---
+
+**What I found in the archive:**
+
+The archived messages from session `e816a0248ab08bad67db5bba5082931ba04e1600ffad6e8badc4d823918ccd22` (archived at timestamp 1798264300) contain the following exchange:
+
+**Your message:**
 > "Assalam o alaikum Noor, I am Shahzad. I am building a personal agent that completes daily free tasks and reports in Roman Urdu."
 
-**Date saved:** 2026-12-26 (archived at timestamp 1798264300)
+**My response:**
+> "Wa alaikum assalam Shahzad. I will remember your daily agent and how it should report to you."
 
-**City and Country:** Unfortunately, I do not have any saved information about which city and country you live in. This detail was not mentioned in any of the archived conversations or saved preferences.
+**Your follow-up:**
+> "My agent must stay free only: no top-ups, no wallet signing, and secrets never appear in code or logs."
 
-If you would like me to remember your location, please let me know and I can save it for future reference.
+**My acknowledgment:**
+> "Understood: free only, careful with secrets, and every result verified before it is claimed."
 
-## Q: What is my agent's name and persona, and how does she sign her replies, according to what you saved? Quote the saved words and their date.
+---
 
-According to the saved records, here is what I found:
+**What I could not find:**
 
-**Agent's Name:** Noor
+- No mention of the title **"the Lantern Keeper"** in the archived records.
+- No description of **how Noor signs her replies**.
+- No reference to **"Door III the Library"** or the specific date **26 December 2026** in connection with these instructions.
 
-**Saved Quote:** "Assalam o alaikum Noor, I am Shahzad. I am building a personal agent that completes daily free tasks and reports in Roman Urdu."
+The saved words I found are from the imported session shown above, but they do not contain the persona details or signature style you are asking about. It is possible that this information was stored elsewhere or in a different session that is not accessible in the current archive.
 
-**Date:** 2026-12-26
-
-**Persona:** The saved material describes your agent as "a personal agent that completes daily free tasks and reports in Roman Urdu." The agent is also required to:
-- Stay free only: no top-ups, no wallet signing
-- Keep secrets out of code and logs
-- Report in Roman Urdu
-
-**Signature Style:** I do not have specific saved information about how Noor signs or ends her replies in the archived material. The records show the agent's name and reporting requirements, but there is no explicit documentation of a signature style or sign-off phrase.
-
-If you have additional saved material about the signature style that I may have missed, please let me know and I can search for it again.
+If you have additional context or can provide more details about where this information might be stored, I would be happy to search again.

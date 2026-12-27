@@ -3,13 +3,12 @@ import os, json, time, urllib.request
 KEY = os.environ["OG_API_KEY"]
 URL = "https://router-api.0g.ai/v1/chat/completions"
 QUESTIONS = [
-    "What was my Christmas wish? Quote back exactly what you saved about it, and the date you saved it.",
-    "What is my name, and which city and country do I live in, according to what you saved about me? Quote the saved words and their date.",
-    "What is my agent's name and persona, and how does she sign her replies, according to what you saved? Quote the saved words and their date.",
+    "What was my Christmas wish? Search your saved memory from 26 December 2026, Door III the Library, and quote back exactly the wish you saved for Shahzad, with the date you saved it.",
+    "On 26 December 2026 in Door III the Library I asked you to remember who I am and where I live. What is my name, and which city and country do I live in? Quote the saved words and their date.",
+    "On 26 December 2026 in Door III the Library I asked you to remember my agent Noor, the Lantern Keeper. What is her persona, and how does she sign her replies? Quote the saved words and their date.",
 ]
 
 def ask(q):
-    # Fresh session: single user message, no system prompt, no history.
     for attempt in range(3):
         body = json.dumps({"model": "0gm-2.0", "messages": [{"role": "user", "content": q}], "max_tokens": 2000}).encode()
         req = urllib.request.Request(URL, data=body, headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json", "X-0G-Source-Id": "advent-of-0g"})

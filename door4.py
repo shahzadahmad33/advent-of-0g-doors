@@ -3,9 +3,9 @@ import os, json, time, urllib.request
 KEY = os.environ["OG_API_KEY"]
 URL = "https://router-api.0g.ai/v1/chat/completions"
 QUESTIONS = [
-    "What was my Christmas wish? Search your saved memory from 26 December 2026, Door III the Library, and quote back exactly the wish you saved for Shahzad, with the date you saved it.",
-    "On 26 December 2026 in Door III the Library I asked you to remember who I am and where I live. What is my name, and which city and country do I live in? Quote the saved words and their date.",
-    "On 26 December 2026 in Door III the Library I asked you to remember my agent Noor, the Lantern Keeper. What is her persona, and how does she sign her replies? Quote the saved words and their date.",
+    "What was my Christmas wish? Meri Christmas wish kya thi jo tum ne Shahzad ke liye save ki thi, Wishpost-33 wali? Apni saved memory search karke woh wish exact quote karo aur date batao jab save ki thi.",
+    "Mera naam kya hai aur main kis sheher aur mulk mein rehta hun, jo tum ne meri saved memory mein likha tha? Saved words exact quote karo aur date batao.",
+    "Meri agent Noor, the Lantern Keeper, ki persona kya hai aur woh apne replies kaise sign karti hai, jo tum ne save kiya tha? Saved words exact quote karo aur date batao.",
 ]
 
 def ask(q):

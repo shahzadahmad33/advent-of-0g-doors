@@ -1,0 +1,21 @@
+name: Door IV Whispering Gallery
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  door4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask fresh-session recall questions
+        env:
+          OG_API_KEY: ${{ secrets.OG_API_KEY }}
+        run: python3 door4.py
+      - name: Commit proof
+        run: |
+          git config user.name "shahzadahmad33"
+          git config user.email "actions@github.com"
+          git add door-4.md
+          git commit -m "Door IV proof: fresh-session recall answers" || echo "nothing to commit"
+          git push

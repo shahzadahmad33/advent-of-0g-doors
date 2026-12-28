@@ -1,0 +1,19 @@
+name: Door V - The Workbench
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/door5.yml"
+      - "door5.py"
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Door V (key only from secret)
+        env:
+          OG_API_KEY: ${{ secrets.OG_API_KEY }}
+        run: python door5.py

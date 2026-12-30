@@ -1,0 +1,27 @@
+name: Door VII - Sleigh Launch (30 Dec)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  door7:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Door VII agent call
+        env:
+          OG_API_KEY: ${{ secrets.OG_API_KEY }}
+        run: python door7.py
+      - name: Commit proof
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add door-7.md
+          git commit -m "Door VII proof: Sleigh Launch memory card answer (30 Dec)" || echo "nothing to commit"
+          git push
